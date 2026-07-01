@@ -1,0 +1,2 @@
+[console_scripts]
+start-server = fast_api:main
