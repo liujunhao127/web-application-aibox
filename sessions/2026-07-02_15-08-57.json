@@ -1,0 +1,77 @@
+{
+  "current_session": "2026-07-02_15-08-57",
+  "messages": [
+    {
+      "role": "user",
+      "content": "你好"
+    },
+    {
+      "role": "assistant",
+      "content": "\n\n你好！欢迎来到字谜世界！我来出题啦：**「一加一不是二」打一字。** 你准备好了吗？"
+    },
+    {
+      "role": "user",
+      "content": "王"
+    },
+    {
+      "role": "assistant",
+      "content": "\n\n太棒了！就是「王」字！要不要再来一题？"
+    },
+    {
+      "role": "user",
+      "content": "来"
+    },
+    {
+      "role": "assistant",
+      "content": "\n\n好的！来一道新的字谜：**「一人在内」打一字。** 你准备好猜了吗？"
+    },
+    {
+      "role": "user",
+      "content": "肉"
+    },
+    {
+      "role": "assistant",
+      "content": "\n\n太棒了！就是「肉」字！要不要再来一题？"
+    },
+    {
+      "role": "user",
+      "content": "来"
+    },
+    {
+      "role": "assistant",
+      "content": "\n\n好的！来一道新的字谜：**「门里有口」打一字。** 你准备好猜了吗？"
+    },
+    {
+      "role": "user",
+      "content": "问"
+    },
+    {
+      "role": "assistant",
+      "content": "\n\n好的！来一道新的字谜：**「三人又重逢」打一字。** 你准备好猜了吗？"
+    },
+    {
+      "role": "user",
+      "content": "众"
+    },
+    {
+      "role": "assistant",
+      "content": "\n\n太棒了！就是「众」字！要不要再来一题？"
+    },
+    {
+      "role": "user",
+      "content": "可以"
+    },
+    {
+      "role": "assistant",
+      "content": "\n\n好的！来一道新的字谜：**「半吃半拿」打一字。** 你准备好猜了吗？"
+    },
+    {
+      "role": "user",
+      "content": "哈"
+    },
+    {
+      "role": "assistant",
+      "content": "\n\n太棒了！就是「哈」字！要不要再来一题？"
+    }
+  ]
+}
